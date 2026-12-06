@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="fi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Kampuksen lounaslistat · 2026-12-06</title>
+<style>
+:root{--bg:#f7f4ef;--card:#fff;--ink:#1b1917;--muted:#6f6760;--line:#e6e0d6}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;font-size:16px;line-height:1.55}
+.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
+.top{padding:56px 0 6px}
+h1{margin:0 0 8px;font-size:clamp(1.8rem,4.2vw,2.7rem);letter-spacing:-.02em;line-height:1.1}
+.sub{margin:0;color:var(--muted);font-size:1.05rem}
+.sub strong{color:var(--ink);font-weight:600;text-transform:capitalize}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(310px,1fr));align-items:start;padding:28px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden;box-shadow:0 1px 2px rgba(27,25,23,.05),0 18px 40px -30px rgba(27,25,23,.5)}
+.card-head{padding:18px 22px;border-bottom:1px solid var(--line);border-top:4px solid var(--accent)}
+.card-head h2{margin:0;font-size:1.22rem;letter-spacing:-.01em}
+.addr{margin:3px 0 0;color:var(--muted);font-size:.88rem}
+.meals{padding:4px 22px 18px}
+.meal{padding:16px 0;border-bottom:1px dashed var(--line)}
+.meal:last-child{border-bottom:0;padding-bottom:4px}
+.meal-head{display:flex;justify-content:space-between;align-items:baseline;gap:12px}
+.meal-kind{font-size:.76rem;letter-spacing:.09em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.price{font-variant-numeric:tabular-nums;font-weight:600;font-size:.9rem;background:#f2eee7;border-radius:999px;padding:2px 10px;white-space:nowrap}
+.meal-name{margin:7px 0 3px;font-size:1.04rem;font-weight:650}
+.sides{margin:0;color:var(--muted);font-size:.94rem}
+.meta{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:10px 0 0}
+.chip{font-size:.71rem;border:1px solid #dcd5ca;border-radius:999px;padding:2px 8px;color:#4a443f;background:#fbf9f5;white-space:nowrap}
+.allergens{font-size:.71rem;color:#8a8179}
+.empty{margin:22px 0;color:var(--muted);font-style:italic}
+footer{padding:26px 0 64px;color:var(--muted);font-size:.85rem}
+footer p{margin:4px 0}
+footer a{color:inherit}
+@media print{body{background:#fff}.card{box-shadow:none;break-inside:avoid}.grid{grid-template-columns:1fr 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header class="top">
+<h1>Kampuksen lounaslistat</h1>
+<p class="sub"><strong>sunnuntai 6. joulukuuta 2026</strong> · Lappeenranta</p>
+</header>
+<main class="grid">
+<section class="card" style="--accent:#7c5cff"><header class="card-head"><h2>LUT Buffet</h2><p class="addr">Yliopistonkatu 34</p></header><div class="meals"><p class="empty">Ei ruokalistaa tänään.</p></div></section><section class="card" style="--accent:#d4497a"><header class="card-head"><h2>Yolo Restaurant</h2><p class="addr">Yliopistonkatu 34</p></header><div class="meals"><p class="empty">Ei ruokalistaa tänään.</p></div></section><section class="card" style="--accent:#2f9e6b"><header class="card-head"><h2>Ravintola Skinnarila</h2><p class="addr">Yliopistonkatu 36</p></header><div class="meals"><p class="empty">Ei ruokalistaa tänään.</p></div></section>
+</main>
+<footer>
+<p>Lähde: <a href="https://lutlunch.fi">lutlunch.fi</a> · LUT Buffet, Yolo, Ravintola Skinnarila.</p>
+<p>Hinnat ovat opiskelijahintoja (KELA-tuki). Ruokavaliotiedot ovat suuntaa-antavia — varmista ravintolasta.</p>
+<p>Sivu päivitetään automaattisesti joka aamu klo 6 (Activepieces). Viimeisin ajo: 6.12.2026 klo 14.21.</p>
+</footer>
+</div>
+</body>
+</html>
